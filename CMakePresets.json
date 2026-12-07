@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": { "major": 3, "minor": 24, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "ci",
+      "displayName": "CI: GCC + Ninja, both links",
+      "description": "Builds the library on its own with every port default, warnings as errors. Needs gcc and ninja on PATH.",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "generator": "Ninja",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "gcc",
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_COMPILE_WARNING_AS_ERROR": "ON",
+        "MSGC_WITH_UART_LINK": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "ci", "displayName": "Debug", "configurePreset": "ci" }
+  ]
+}
