@@ -37,6 +37,16 @@ extern "C"
 #endif
 
 /*******************************************************************************
+** Version
+*******************************************************************************/
+#define MSGC_VERSION_MAJOR (0u)
+#define MSGC_VERSION_MINOR (1u)
+#define MSGC_VERSION_PATCH (0u)
+
+/** @brief The version as text. */
+#define MSGC_VERSION "0.1.0"
+
+/*******************************************************************************
 ** Constants
 *******************************************************************************/
 /** @brief Maximum payload length of a command message. */

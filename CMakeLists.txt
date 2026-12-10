@@ -1,6 +1,7 @@
 cmake_minimum_required(VERSION 3.21) # PROJECT_IS_TOP_LEVEL
 
 project(abo_message_channel
+        VERSION 0.1.0
         DESCRIPTION "msgc: the message channel library of the Anybus ONE"
         LANGUAGES C)
 
