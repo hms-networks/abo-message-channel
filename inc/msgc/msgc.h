@@ -41,10 +41,10 @@ extern "C"
 *******************************************************************************/
 #define MSGC_VERSION_MAJOR (0u)
 #define MSGC_VERSION_MINOR (2u)
-#define MSGC_VERSION_PATCH (0u)
+#define MSGC_VERSION_PATCH (1u)
 
 /** @brief The version as text. */
-#define MSGC_VERSION "0.2.0"
+#define MSGC_VERSION "0.2.1"
 
 /*******************************************************************************
 ** Constants

@@ -3,7 +3,7 @@
 msgc, the message channel library of the **Anybus ONE**. It carries requests
 and responses between services on your host and on the Anybus ONE, over a link
 of the host interface that retransmits what is lost. The links today are the
-message channel area of the Fast SPI frame and a UART.
+message channel area of the SPI frame and a UART.
 
 Most hosts use it through
 [abo-host](https://github.com/hms-networks/abo-host), which sets a channel up
